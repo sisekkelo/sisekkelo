@@ -1,4 +1,4 @@
-# Hello git-world!!
+# Hello there👋🏾!!!
 My name is Sisekelo, sophomore student at the school of Electrical Engineering in Belgrade, Serbia.
 
 # Academic subjects:
