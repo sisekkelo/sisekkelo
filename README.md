@@ -1,5 +1,5 @@
 # Hello git-world!!
-Second year student at the School of Electrical Engineering, Belgrade
+My name is Sisekelo, sophomore student at the school of Electrical Engineering in Belgrade, Serbia.
 
 # Academic subjects:
 - Algorithms and Data Structures
@@ -8,6 +8,5 @@ Second year student at the School of Electrical Engineering, Belgrade
 - Fundamentals of Computer Engineering
 
 # Practical interests:
-- web development
-- front and back end development
-- back end systems
+Alongside my academic obligations, I am professionally in pursuit of a position as Full-Stack Engineer.
+I am currently focusing on Web Development.
